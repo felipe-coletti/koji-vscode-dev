@@ -23,9 +23,12 @@ or, for VSCodium, Cursor and other editors, from
 ## Requirements
 
 The language server is `kojic`, the compiler of Koji: install it from the
-[download page](https://koji-language.github.io/koji-website/download.html), and put it on the
+[download page](https://koji-lang.dev/download.html), and put it on the
 `PATH`, or name it with the setting `koji.kojicPath`. Without it, the extension still colors the
 code.
+
+The extension follows the versions of Koji by their first two numbers: 0.2.x works with Koji 0.2.x.
+Its last number is its own, for fixes of the extension.
 
 ## Settings
 
