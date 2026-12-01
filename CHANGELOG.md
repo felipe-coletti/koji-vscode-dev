@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1
+
+-   The code inside `${...}` in a string is colored as code, not as the string around it, with
+    every theme, and a block inside it, as of a function, no longer ends it at its `}`.
+
 ## 0.2.0
 
 For Koji 0.2.0:
