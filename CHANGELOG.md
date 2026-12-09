@@ -3,6 +3,7 @@
 ## Unreleased
 
 -   `unsafe` is colored as a modifier in an `unsafe mut` declaration (of the standard library).
+-   `exclusive` is colored as a modifier in a `foreign 'lib' exclusive { }` block (Koji 0.4.0).
 
 ## 0.2.1
 
