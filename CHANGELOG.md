@@ -1,7 +1,13 @@
 # Changelog
 
-## Unreleased
+## 0.6.0
 
+For Koji 0.6.0:
+
+-   Line comments now begin with `#` instead of `//`, including comments with `Ctrl+/`.
+-   Block comments (`/* ... */`) are no longer supported.
+-   Syntax highlighting for the root (`//`) and compound root assignment (`//=`) operators.
+-   Syntax highlighting for `exclusive` and `unsafe mut`.
 -   `unsafe` is colored as a modifier in an `unsafe mut` declaration (of the standard library).
 -   `exclusive` is colored as a modifier in a `foreign 'lib' exclusive { }` block (Koji 0.4.0).
 
